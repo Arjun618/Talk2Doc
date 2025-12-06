@@ -1,10 +1,10 @@
-# TalkDocs2
+# Talk2Doc
 
 A documentation chatbot that crawls websites and answers questions using the content it finds. Built with RAG (Retrieval-Augmented Generation) to provide accurate, context-aware responses from your documentation.
 
 ## What it does
 
-TalkDocs2 lets you point it at any documentation website or GitHub repository, and it will crawl the content, understand it, and answer questions about it. Think of it as having a knowledgeable assistant that has read all your docs and can help users find what they need.
+Talk2Doc lets you point it at any documentation website or GitHub repository, and it will crawl the content, understand it, and answer questions about it. Think of it as having a knowledgeable assistant that has read all your docs and can help users find what they need.
 
 ### Key capabilities
 
@@ -156,7 +156,7 @@ The backend will run on http://localhost:8000 and the frontend on http://localho
 
 ---
 
-## Using TalkDocs2
+## Using Talk2Doc
 
 **Adding documentation:**
 1. Open the app and click Settings
@@ -177,7 +177,7 @@ You can crawl multiple documentation sites and switch between them. Each source 
 
 ## Command Line Interface (CLI)
 
-TalkDocs2 includes a powerful CLI for terminal-based interaction. After installing dependencies, you can use it from the backend directory:
+Talk2Doc includes a powerful CLI for terminal-based interaction. After installing dependencies, you can use it from the backend directory:
 
 > The CLI uses the **same vector store, model provider, and environment variables** as the backend API.
 
@@ -206,7 +206,7 @@ When you run `python cli.py` without any arguments, you'll see an interactive me
 
 ```
 ╔═══════════════════════════════════════════════════════════╗
-║           TalkDocs2 - Documentation Chatbot           ║
+║           Talk2Doc - Documentation Chatbot           ║
 ╚═══════════════════════════════════════════════════════════╝
 
 Main Menu:
@@ -357,7 +357,7 @@ Documents are stored in `./data/chroma_db/` using ChromaDB with FastEmbed for ve
 
 ### Model providers & environment variables
 
-TalkDocs2 supports two model providers:
+Talk2Doc supports two model providers:
 
 - **LM Studio (local, default)**
 - **Google Gemini (cloud)**
@@ -409,7 +409,7 @@ These limits keep prompts efficient while still giving the model enough context 
 ## Project structure
 
 ```
-TalkDocs2/
+Talk2Doc/
 ├── backend/                 # FastAPI backend
 │   ├── main.py             # Main application
 │   ├── crawler.py          # Website crawler
